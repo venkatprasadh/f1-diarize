@@ -1,0 +1,854 @@
+[
+  {
+    "start": 0.49,
+    "end": 5.633,
+    "speaker": "SPEAKER_00",
+    "text": "There is drizzle in the air, and I'm hearing that there is a big difference in starting tire."
+  },
+  {
+    "start": 5.773,
+    "end": 9.976,
+    "speaker": "SPEAKER_00",
+    "text": "And it looks like the McLarens are opting for intermediate tires to start the race."
+  },
+  {
+    "start": 12.158,
+    "end": 14.479,
+    "speaker": "SPEAKER_01",
+    "text": "Round five begins in a few moments' time."
+  },
+  {
+    "start": 18.562,
+    "end": 21.664,
+    "speaker": "SPEAKER_01",
+    "text": "And the lights have not gone out, and there must be yellow lights."
+  },
+  {
+    "start": 21.784,
+    "end": 23.585,
+    "speaker": "SPEAKER_01",
+    "text": "An extra formation lap has been called."
+  },
+  {
+    "start": 24.025,
+    "end": 24.786,
+    "speaker": "SPEAKER_01",
+    "text": "It's not going in gear."
+  },
+  {
+    "start": 26.987,
+    "end": 30.852,
+    "speaker": "SPEAKER_01",
+    "text": "And we will finally begin this Grand Prix when the five red lights go out."
+  },
+  {
+    "start": 31.372,
+    "end": 34.276,
+    "speaker": "SPEAKER_01",
+    "text": "And the Canadian Grand Prix is underway."
+  },
+  {
+    "start": 34.556,
+    "end": 36.859,
+    "speaker": "SPEAKER_01",
+    "text": "Lando Norris with the chance, gets the launch."
+  },
+  {
+    "start": 37.099,
+    "end": 39.161,
+    "speaker": "SPEAKER_01",
+    "text": "Lando Norris to the lead of the Grand Prix."
+  },
+  {
+    "start": 39.181,
+    "end": 40.222,
+    "speaker": "SPEAKER_01",
+    "text": "Can he slow it down?"
+  },
+  {
+    "start": 40.403,
+    "end": 42.645,
+    "speaker": "SPEAKER_01",
+    "text": "The Mercedes did not get the launch off the line."
+  },
+  {
+    "start": 42.926,
+    "end": 47.291,
+    "speaker": "SPEAKER_01",
+    "text": "On the Red Wall's thick tires, Piastri has not been able to do what his teammate could."
+  },
+  {
+    "start": 47.651,
+    "end": 51.173,
+    "speaker": "SPEAKER_01",
+    "text": "An amazing start for Lando Norris, who launches through."
+  },
+  {
+    "start": 51.473,
+    "end": 55.235,
+    "speaker": "SPEAKER_01",
+    "text": "It's Antonelli in second, then it's Russell in third, Lewis Hamilton is P4."
+  },
+  {
+    "start": 55.275,
+    "end": 60.498,
+    "speaker": "SPEAKER_00",
+    "text": "Yeah, Piastri's gone backwards, once again he's lost the place to Hamilton, but Norris is on the intermediate."
+  },
+  {
+    "start": 60.839,
+    "end": 67.703,
+    "speaker": "SPEAKER_00",
+    "text": "The softs, they're okay at this stage, they're still on the track, and they will only get better, so it's brilliant for Norris to lead."
+  },
+  {
+    "start": 67.743,
+    "end": 71.525,
+    "speaker": "SPEAKER_00",
+    "text": "Oh, big lock-up for Gasly further back, the slick tyres, they're coping."
+  },
+  {
+    "start": 73.275,
+    "end": 74.399,
+    "speaker": "SPEAKER_01",
+    "text": "Piastri bails out of it."
+  },
+  {
+    "start": 74.439,
+    "end": 78.031,
+    "speaker": "SPEAKER_01",
+    "text": "He's not interested in the intermediate tyre anymore, but our race leader is on."
+  },
+  {
+    "start": 78.312,
+    "end": 80.098,
+    "speaker": "SPEAKER_01",
+    "text": "Max Verstappen goes up to fifth position."
+  },
+  {
+    "start": 82.025,
+    "end": 85.046,
+    "speaker": "SPEAKER_01",
+    "text": "Antonelli will be trying to clear Norris as quickly as possible."
+  },
+  {
+    "start": 85.306,
+    "end": 86.606,
+    "speaker": "SPEAKER_01",
+    "text": "And it looks like he's going to do so."
+  },
+  {
+    "start": 86.846,
+    "end": 88.687,
+    "speaker": "SPEAKER_01",
+    "text": "It's time for another new race leader."
+  },
+  {
+    "start": 88.887,
+    "end": 90.527,
+    "speaker": "SPEAKER_01",
+    "text": "Lando Norris has been called to the pit lane."
+  },
+  {
+    "start": 90.767,
+    "end": 93.248,
+    "speaker": "SPEAKER_01",
+    "text": "And Kimi Antonelli will wait."
+  },
+  {
+    "start": 93.808,
+    "end": 95.628,
+    "speaker": "SPEAKER_01",
+    "text": "And then he will fight his teammate for the win."
+  },
+  {
+    "start": 95.668,
+    "end": 97.589,
+    "speaker": "SPEAKER_01",
+    "text": "McLaren gambled and it came undone."
+  },
+  {
+    "start": 97.869,
+    "end": 102.13,
+    "speaker": "SPEAKER_01",
+    "text": "It is Antonelli, then Russell, then Hamilton for the lead in Canada."
+  },
+  {
+    "start": 102.21,
+    "end": 103.17,
+    "speaker": "SPEAKER_01",
+    "text": "What a start to this one."
+  },
+  {
+    "start": 103.33,
+    "end": 104.23,
+    "speaker": "SPEAKER_01",
+    "text": "And here comes Russell."
+  },
+  {
+    "start": 104.39,
+    "end": 105.671,
+    "speaker": "SPEAKER_01",
+    "text": "He's trying to get alongside."
+  },
+  {
+    "start": 105.831,
+    "end": 108.271,
+    "speaker": "SPEAKER_01",
+    "text": "These two about to go wheel to wheel once again."
+  },
+  {
+    "start": 108.611,
+    "end": 110.132,
+    "speaker": "SPEAKER_01",
+    "text": "Antonelli stays ahead."
+  },
+  {
+    "start": 110.432,
+    "end": 111.912,
+    "speaker": "SPEAKER_01",
+    "text": "Game on between the Silver Arrow"
+  },
+  {
+    "start": 114.554,
+    "end": 119.977,
+    "speaker": "SPEAKER_01",
+    "text": "And this is for the lead, and George Russell goes through, and to nearly nearly into the back of his teammate."
+  },
+  {
+    "start": 120.538,
+    "end": 126.382,
+    "speaker": "SPEAKER_01",
+    "text": "An extraordinarily close moment, but it's Russell who leads the Grand Prix, our third different leader of the race."
+  },
+  {
+    "start": 128.267,
+    "end": 135.315,
+    "speaker": "SPEAKER_01",
+    "text": "And it's George Russell trying to take another seven points out of Kimi Antonelli's championship lead that stood at 18."
+  },
+  {
+    "start": 135.535,
+    "end": 138.478,
+    "speaker": "SPEAKER_01",
+    "text": "And that is Max Verstappen to the inside of Lewis Hamilton."
+  },
+  {
+    "start": 138.659,
+    "end": 140.401,
+    "speaker": "SPEAKER_01",
+    "text": "A decisive move at turn one."
+  },
+  {
+    "start": 140.641,
+    "end": 143.184,
+    "speaker": "SPEAKER_01",
+    "text": "And we're getting so much overtaking at the front of the field."
+  },
+  {
+    "start": 145.911,
+    "end": 146.592,
+    "speaker": "SPEAKER_00",
+    "text": "lock-up for Behrmann."
+  },
+  {
+    "start": 147.333,
+    "end": 147.653,
+    "speaker": "SPEAKER_00",
+    "text": "He's off."
+  },
+  {
+    "start": 148.414,
+    "end": 163.434,
+    "speaker": "SPEAKER_01",
+    "text": "Oh, Behrmann is going to have his exit compromised, and this is going to be an opportunity for Pierre Gasly, who takes the place, and those soft tyres struggling, and Behrmann stays ahead of the McLaren for the moment, but for not much longer, Lando Norris improves back to the points then."
+  },
+  {
+    "start": 165.463,
+    "end": 168.945,
+    "speaker": "SPEAKER_00",
+    "text": "The gap Colapinto to Hadjar is 15, so huge field spread."
+  },
+  {
+    "start": 169.105,
+    "end": 170.626,
+    "speaker": "SPEAKER_00",
+    "text": "Antonelli's the race leader."
+  },
+  {
+    "start": 170.966,
+    "end": 173.448,
+    "speaker": "SPEAKER_01",
+    "text": "Wow, Antonelli has got past Russell."
+  },
+  {
+    "start": 173.708,
+    "end": 175.769,
+    "speaker": "SPEAKER_01",
+    "text": "Russell has got past Antonelli again."
+  },
+  {
+    "start": 176.089,
+    "end": 181.092,
+    "speaker": "SPEAKER_01",
+    "text": "Pass and repass for the Silver Arrows, and Russell gets ahead by the chicane."
+  },
+  {
+    "start": 181.332,
+    "end": 187.136,
+    "speaker": "SPEAKER_00",
+    "text": "So Russell must have made a mistake at the hairpin, wow, he was really on the edge of the rear tyre out of the final corner too."
+  },
+  {
+    "start": 187.756,
+    "end": 189.037,
+    "speaker": "SPEAKER_00",
+    "text": "Antonelli's gonna have a chance into"
+  },
+  {
+    "start": 189.077,
+    "end": 192.319,
+    "speaker": "SPEAKER_01",
+    "text": "turn one, dives to the inside, can he slow it down?"
+  },
+  {
+    "start": 193.0,
+    "end": 198.383,
+    "speaker": "SPEAKER_01",
+    "text": "Jolyon Palmer takes a step back because we didn't know if the championship leader would be able to scrub off the speed."
+  },
+  {
+    "start": 198.623,
+    "end": 203.747,
+    "speaker": "SPEAKER_01",
+    "text": "What a battle across two different races this weekend we have seen from the Mercedes."
+  },
+  {
+    "start": 205.632,
+    "end": 206.713,
+    "speaker": "SPEAKER_01",
+    "text": "Oscar Piastri is in."
+  },
+  {
+    "start": 206.753,
+    "end": 207.933,
+    "speaker": "SPEAKER_01",
+    "text": "This is not quick for"
+  },
+  {
+    "start": 207.973,
+    "end": 208.533,
+    "speaker": "SPEAKER_00",
+    "text": "Piastri."
+  },
+  {
+    "start": 208.634,
+    "end": 209.754,
+    "speaker": "SPEAKER_00",
+    "text": "Was it a front wing change?"
+  },
+  {
+    "start": 209.894,
+    "end": 212.556,
+    "speaker": "SPEAKER_00",
+    "text": "Has Piastri tripped over Albon or something there?"
+  },
+  {
+    "start": 212.576,
+    "end": 215.297,
+    "speaker": "SPEAKER_00",
+    "text": "It looked like there was work going on in the front of the car for Piastri."
+  },
+  {
+    "start": 216.497,
+    "end": 217.118,
+    "speaker": "SPEAKER_01",
+    "text": "Oh!"
+  },
+  {
+    "start": 217.578,
+    "end": 220.339,
+    "speaker": "SPEAKER_01",
+    "text": "And that was a late lunge that Alex Albon didn't see coming."
+  },
+  {
+    "start": 220.459,
+    "end": 225.642,
+    "speaker": "SPEAKER_01",
+    "text": "That's a 10-second time penalty for Oscar Piastri for clouting the side of Alex Albon's Williams."
+  },
+  {
+    "start": 225.802,
+    "end": 227.303,
+    "speaker": "SPEAKER_01",
+    "text": "Albon is out of this Grand Prix."
+  },
+  {
+    "start": 229.537,
+    "end": 231.999,
+    "speaker": "SPEAKER_00",
+    "text": "Russell's been quick through Turn 8 all weekend."
+  },
+  {
+    "start": 232.059,
+    "end": 233.921,
+    "speaker": "SPEAKER_00",
+    "text": "That's where his pole differences have been."
+  },
+  {
+    "start": 234.241,
+    "end": 238.004,
+    "speaker": "SPEAKER_00",
+    "text": "It gives him enough of an advantage to stay out of the window, but... Oh, he's locked up again!"
+  },
+  {
+    "start": 238.224,
+    "end": 238.985,
+    "speaker": "SPEAKER_01",
+    "text": "He's wide!"
+  },
+  {
+    "start": 239.285,
+    "end": 240.586,
+    "speaker": "SPEAKER_01",
+    "text": "Antonelli goes through!"
+  },
+  {
+    "start": 241.006,
+    "end": 241.687,
+    "speaker": "SPEAKER_01",
+    "text": "Not quite!"
+  },
+  {
+    "start": 242.227,
+    "end": 246.451,
+    "speaker": "SPEAKER_01",
+    "text": "Standing on the power, but checking the mirrors, because Antonelli is right there!"
+  },
+  {
+    "start": 246.931,
+    "end": 261.747,
+    "speaker": "SPEAKER_01",
+    "text": "what a show these two are putting on russell couldn't get it slowed down and this time Antonelli is going to check the mirrors no they're side by side again separated by hardly anything and this time Antonelli played the long game but he is making russell sweat"
+  },
+  {
+    "start": 263.749,
+    "end": 266.27,
+    "speaker": "SPEAKER_01",
+    "text": "Russell waited for this chance, joined the team."
+  },
+  {
+    "start": 266.79,
+    "end": 268.45,
+    "speaker": "SPEAKER_01",
+    "text": "He felt a year too late."
+  },
+  {
+    "start": 268.51,
+    "end": 269.21,
+    "speaker": "SPEAKER_01",
+    "text": "Wide again!"
+  },
+  {
+    "start": 269.591,
+    "end": 273.992,
+    "speaker": "SPEAKER_01",
+    "text": "Antonelli with the move again, and it's damp out there at the exit of Turn 10."
+  },
+  {
+    "start": 274.072,
+    "end": 275.312,
+    "speaker": "SPEAKER_01",
+    "text": "Compromised once more."
+  },
+  {
+    "start": 275.852,
+    "end": 277.433,
+    "speaker": "SPEAKER_01",
+    "text": "Antonelli will not want to wait."
+  },
+  {
+    "start": 277.713,
+    "end": 281.054,
+    "speaker": "SPEAKER_01",
+    "text": "Antonelli will want to make the decisive move on the outside line."
+  },
+  {
+    "start": 281.214,
+    "end": 282.314,
+    "speaker": "SPEAKER_01",
+    "text": "But for how much longer?"
+  },
+  {
+    "start": 282.534,
+    "end": 287.475,
+    "speaker": "SPEAKER_01",
+    "text": "Kimi Antonelli finally gets by, and it's a change of lead that has been coming."
+  },
+  {
+    "start": 287.755,
+    "end": 292.997,
+    "speaker": "SPEAKER_01",
+    "text": "Your new race leader is Kimi Antonelli, who leads in Canada once again."
+  },
+  {
+    "start": 294.823,
+    "end": 299.305,
+    "speaker": "SPEAKER_00",
+    "text": "Kimi's got to just fly right now in exactly the same way as George tried to."
+  },
+  {
+    "start": 299.726,
+    "end": 299.826,
+    "speaker": "SPEAKER_00",
+    "text": "And"
+  },
+  {
+    "start": 299.866,
+    "end": 302.447,
+    "speaker": "SPEAKER_01",
+    "text": "going deep, and it's going to happen again."
+  },
+  {
+    "start": 302.467,
+    "end": 306.629,
+    "speaker": "SPEAKER_01",
+    "text": "I can't believe the amount of lead changes that we've had today."
+  },
+  {
+    "start": 307.069,
+    "end": 309.731,
+    "speaker": "SPEAKER_01",
+    "text": "Russell retakes the lead, but for how long?"
+  },
+  {
+    "start": 310.071,
+    "end": 311.332,
+    "speaker": "SPEAKER_01",
+    "text": "On the back straight we go."
+  },
+  {
+    "start": 312.172,
+    "end": 317.175,
+    "speaker": "SPEAKER_01",
+    "text": "Antonelli versus Russell to 200 miles an hour, and Antonelli is coming back."
+  },
+  {
+    "start": 317.715,
+    "end": 319.255,
+    "speaker": "SPEAKER_01",
+    "text": "But it's Russell with the inside line."
+  },
+  {
+    "start": 319.475,
+    "end": 320.556,
+    "speaker": "SPEAKER_01",
+    "text": "Are they going to make contact?"
+  },
+  {
+    "start": 320.856,
+    "end": 322.356,
+    "speaker": "SPEAKER_01",
+    "text": "Antonelli has to bail out."
+  },
+  {
+    "start": 322.576,
+    "end": 324.137,
+    "speaker": "SPEAKER_01",
+    "text": "Russell will claim it's his corner."
+  },
+  {
+    "start": 324.397,
+    "end": 328.718,
+    "speaker": "SPEAKER_01",
+    "text": "And these two contenders are pushing each other over the edge."
+  },
+  {
+    "start": 330.558,
+    "end": 331.318,
+    "speaker": "SPEAKER_00",
+    "text": "And he gets the call."
+  },
+  {
+    "start": 331.338,
+    "end": 332.319,
+    "speaker": "SPEAKER_00",
+    "text": "Give the position back."
+  },
+  {
+    "start": 332.799,
+    "end": 333.299,
+    "speaker": "SPEAKER_00",
+    "text": "Why, mate?"
+  },
+  {
+    "start": 333.339,
+    "end": 333.959,
+    "speaker": "SPEAKER_00",
+    "text": "You pushed me off."
+  },
+  {
+    "start": 334.639,
+    "end": 335.339,
+    "speaker": "SPEAKER_00",
+    "text": "And I was ahead."
+  },
+  {
+    "start": 335.88,
+    "end": 337.44,
+    "speaker": "SPEAKER_00",
+    "text": "Like, what's the point?"
+  },
+  {
+    "start": 339.353,
+    "end": 342.435,
+    "speaker": "SPEAKER_00",
+    "text": "we've seen many a great defensive drive I'm thinking"
+  },
+  {
+    "start": 342.695,
+    "end": 359.065,
+    "speaker": "SPEAKER_01",
+    "text": "he's off he's off George Russell makes a mistake Kimi Antonelli takes the lead Russell is coming to a halt George Russell is retiring from the race lead of the Canadian Grand Prix and it's heartbreak it's fury and it's the end of the road for George Russell"
+  },
+  {
+    "start": 361.793,
+    "end": 362.993,
+    "speaker": "SPEAKER_01",
+    "text": "Hadjar finds himself"
+  },
+  {
+    "start": 363.053,
+    "end": 363.473,
+    "speaker": "SPEAKER_00",
+    "text": "in fourth."
+  },
+  {
+    "start": 363.593,
+    "end": 365.274,
+    "speaker": "SPEAKER_00",
+    "text": "Leclerc is in fifth place."
+  },
+  {
+    "start": 365.614,
+    "end": 367.274,
+    "speaker": "SPEAKER_00",
+    "text": "Possibly had to stack behind Hamilton."
+  },
+  {
+    "start": 367.294,
+    "end": 369.695,
+    "speaker": "SPEAKER_00",
+    "text": "They were quite close, the two Ferraris, so that's cost them."
+  },
+  {
+    "start": 371.296,
+    "end": 371.956,
+    "speaker": "SPEAKER_00",
+    "text": "This is the battle for"
+  },
+  {
+    "start": 371.996,
+    "end": 373.676,
+    "speaker": "SPEAKER_01",
+    "text": "fourth place at the moment."
+  },
+  {
+    "start": 373.816,
+    "end": 374.176,
+    "speaker": "SPEAKER_01",
+    "text": "Whoa!"
+  },
+  {
+    "start": 374.236,
+    "end": 374.996,
+    "speaker": "SPEAKER_01",
+    "text": "Don't do that!"
+  },
+  {
+    "start": 375.137,
+    "end": 376.477,
+    "speaker": "SPEAKER_01",
+    "text": "That is huge speed!"
+  },
+  {
+    "start": 376.737,
+    "end": 379.938,
+    "speaker": "SPEAKER_01",
+    "text": "My word, that was defensive driving from Isaac Hadjar."
+  },
+  {
+    "start": 381.278,
+    "end": 384.219,
+    "speaker": "SPEAKER_01",
+    "text": "And it's a ten-second time penalty for Isaac Hadjar."
+  },
+  {
+    "start": 384.399,
+    "end": 388.12,
+    "speaker": "SPEAKER_01",
+    "text": "He can move once, and they believe that he moved twice."
+  },
+  {
+    "start": 389.833,
+    "end": 392.495,
+    "speaker": "SPEAKER_01",
+    "text": "Hajar looking in the left hand mirror."
+  },
+  {
+    "start": 392.915,
+    "end": 396.598,
+    "speaker": "SPEAKER_01",
+    "text": "Charles Leclerc will appear ahead and he goes through."
+  },
+  {
+    "start": 396.958,
+    "end": 398.539,
+    "speaker": "SPEAKER_01",
+    "text": "The Ferrari man gets by."
+  },
+  {
+    "start": 398.559,
+    "end": 400.46,
+    "speaker": "SPEAKER_01",
+    "text": "We've"
+  },
+  {
+    "start": 400.48,
+    "end": 401.201,
+    "speaker": "SPEAKER_00",
+    "text": "got an issue here."
+  },
+  {
+    "start": 401.241,
+    "end": 402.162,
+    "speaker": "SPEAKER_00",
+    "text": "Norris is going to retire."
+  },
+  {
+    "start": 402.662,
+    "end": 405.904,
+    "speaker": "SPEAKER_01",
+    "text": "Something's broken about gearbox or something."
+  },
+  {
+    "start": 408.046,
+    "end": 411.528,
+    "speaker": "SPEAKER_01",
+    "text": "And there is damage to the front of Sergio Perez's car."
+  },
+  {
+    "start": 413.069,
+    "end": 414.85,
+    "speaker": "SPEAKER_00",
+    "text": "What has he hit or who has he hit?"
+  },
+  {
+    "start": 415.311,
+    "end": 416.812,
+    "speaker": "SPEAKER_00",
+    "text": "Oh, it's a straight failure."
+  },
+  {
+    "start": 421.293,
+    "end": 421.393,
+    "speaker": "SPEAKER_01",
+    "text": "Whoa!"
+  },
+  {
+    "start": 421.573,
+    "end": 423.116,
+    "speaker": "SPEAKER_01",
+    "text": "Charles Leclerc having to catch it."
+  },
+  {
+    "start": 423.417,
+    "end": 425.682,
+    "speaker": "SPEAKER_01",
+    "text": "And he did, but only just."
+  },
+  {
+    "start": 429.341,
+    "end": 430.881,
+    "speaker": "SPEAKER_01",
+    "text": "And Hamilton's close once again."
+  },
+  {
+    "start": 431.382,
+    "end": 435.282,
+    "speaker": "SPEAKER_01",
+    "text": "Ferrari close to Red Bull in the same stretch once more."
+  },
+  {
+    "start": 435.682,
+    "end": 437.723,
+    "speaker": "SPEAKER_01",
+    "text": "Colapinto checking the mirrors."
+  },
+  {
+    "start": 437.763,
+    "end": 439.223,
+    "speaker": "SPEAKER_01",
+    "text": "He doesn't want to get in the way of this one."
+  },
+  {
+    "start": 439.423,
+    "end": 442.244,
+    "speaker": "SPEAKER_01",
+    "text": "Hamilton with a great chance to go up to second position."
+  },
+  {
+    "start": 443.024,
+    "end": 444.344,
+    "speaker": "SPEAKER_01",
+    "text": "Listen to that."
+  },
+  {
+    "start": 444.744,
+    "end": 448.045,
+    "speaker": "SPEAKER_01",
+    "text": "Montreal sees more magic from Lewis Hamilton."
+  },
+  {
+    "start": 448.325,
+    "end": 451.246,
+    "speaker": "SPEAKER_01",
+    "text": "And the Ferrari driver is through to second place."
+  },
+  {
+    "start": 453.013,
+    "end": 460.6,
+    "speaker": "SPEAKER_01",
+    "text": "Kimi Antonelli wins the Canadian Grand Prix, and he leads the World Championship by 43 points."
+  },
+  {
+    "start": 460.98,
+    "end": 464.544,
+    "speaker": "SPEAKER_01",
+    "text": "The crowd acclaim, Hamilton and Verstappen across the line."
+  },
+  {
+    "start": 464.924,
+    "end": 467.546,
+    "speaker": "SPEAKER_01",
+    "text": "Hamilton's best result of the season in second."
+  },
+  {
+    "start": 468.167,
+    "end": 471.01,
+    "speaker": "SPEAKER_01",
+    "text": "It is a Mercedes win here for the second year in a row."
+  },
+  {
+    "start": 471.25,
+    "end": 478.196,
+    "speaker": "SPEAKER_01",
+    "text": "Russell last year, Antonelli this, and he's on the top step for the fourth Grand Prix in a row, the fourth in his career."
+  },
+  {
+    "start": 479.138,
+    "end": 483.705,
+    "speaker": "SPEAKER_01",
+    "text": "Kimi Antonelli after George Russell had retired in a league of his own."
+  }
+]
